@@ -86,8 +86,7 @@ It is **not a medical diagnosis tool**. Always consult a doctor for serious heal
 ---
 
 ## 👩‍💻 Author
-
-Your Name
+GURSHEEN KAUR
 
 ---
 
